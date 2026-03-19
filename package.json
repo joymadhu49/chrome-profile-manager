@@ -22,12 +22,22 @@
         "portable",
         "nsis"
       ],
-      "icon": "build/icon.png"
+      "icon": "build/icon.png",
+      "signtoolOptions": {
+        "certificateFile": "build/codesign.pfx",
+        "certificatePassword": "ChromeProfileManager2024"
+      }
     },
     "files": [
       "main.js",
       "preload.js",
       "index.html",
+      "styles.css",
+      "renderer.js",
+      "src/**/*",
+      "icon.svg",
+      "build/icon.png",
+      "!build/codesign.pfx",
       "!.runtime-data",
       "!.session-data"
     ],

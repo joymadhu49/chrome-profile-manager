@@ -4,6 +4,10 @@ node_modules/
 # Build output
 dist/
 
+# Code signing certificate (NEVER commit this)
+*.pfx
+*.p12
+
 # Runtime data (created at runtime, user-specific)
 .runtime-data/
 .session-data/
